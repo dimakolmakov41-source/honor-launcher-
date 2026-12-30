@@ -1,4 +1,4 @@
-name: Build APK
+name: Launcher Beta
 on:
   push:
     paths-ignore:
