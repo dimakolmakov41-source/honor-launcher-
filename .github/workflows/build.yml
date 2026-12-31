@@ -20,7 +20,7 @@ jobs:
         with:
           gradle-version: '8.7'
       - run: gradle assembleDebug
-      - run: mv app/build/outputs/apk/debug/app-debug.apk "launcher-android-1.$((GITHUB_RUN_NUMBER+10)).apk"
-      - run: gh release create "v$((GITHUB_RUN_NUMBER+10))" "launcher-android-1.$((GITHUB_RUN_NUMBER+10)).apk" --title "Build $((GITHUB_RUN_NUMBER+10))" --notes-file whatsnew.txt --latest
+      - run: mv app/build/outputs/apk/debug/app-debug.apk "launcher-androidBeta-1.$((GITHUB_RUN_NUMBER+10)).apk"
+      - run: gh release create "v$((GITHUB_RUN_NUMBER+10))" "launcher-androidBeta-1.$((GITHUB_RUN_NUMBER+10)).apk" --title "Build $((GITHUB_RUN_NUMBER+10))" --notes-file whatsnew.txt --latest
         env:
           GH_TOKEN: ${{ github.token }}
